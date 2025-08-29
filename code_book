@@ -1,0 +1,538 @@
+# This program find maximum of two numbers from the input
+// Declare Variables
+integer x
+integer y
+integer max
+
+// Read variable from input
+x = Get next input
+y = Get next input
+
+// Process
+if x > y
+   max = x
+else
+   max = y
+
+// Write to output
+Put max to output
+
+
+# This program will read an array of size 5 of integers and add up the numbers
+// Declare Variables
+integer array(5) A
+integer sum
+
+// Read variable from input
+A[0] = Get next input
+A[1] = Get next input
+A[2] = Get next input
+A[3] = Get next input
+A[4] = Get next input
+
+// Process
+sum = A[0] + A[1] + A[2] + A[3] + A[4]
+
+// Write to output
+Put sum to output
+
+
+# Find the average
+// Declare Variables
+integer array(5) A
+float sum
+float avg
+
+// Read variable from input
+A[0] = Get next input
+A[1] = Get next input
+A[2] = Get next input
+A[3] = Get next input
+A[4] = Get next input
+
+// Process (Find average)
+sum = A[0] + A[1] + A[2] + A[3] + A[4]
+avg = sum / A.size
+
+// Write to output
+Put avg to output
+
+# This is a swap algorithm (mostly)
+// Declare variables
+integer x
+integer y
+integer temp
+
+//Assign variables
+x = 17
+y = 29
+
+// Output values before swapping
+Put "Before swapping\n" to output
+Put "x is: " to output
+Put x to output
+Put ", y is: " to output
+Put y to output
+
+// Swap the values of first and second variable
+temp = x
+x = y
+y = temp
+
+// Output values after swapping
+Put "\nAfter swapping\n" to output
+Put "x is: " to output
+Put x to output
+Put ", y is: " to output
+Put y to output
+
+
+# This program outputs division and remainder (modulo)
+// Define variables
+integer x
+integer y
+
+// Read variable from input
+x = Get next input
+y = Get next input
+
+// Output
+Put "Quotient is: " to output
+Put x / y to output
+Put "\nRemainder is: " to output
+Put x % y to output
+
+
+# 3 variable swapping
+// Define Variables
+integer array(3) A
+integer temp
+
+// Get inputs
+A[0] = Get next input
+A[1] = Get next input
+A[2] = Get next input
+
+// Swapping logic
+
+temp = A[1]
+A[1] = A[0]
+A[0] = A[2]
+A[2] = temp
+
+
+# Pythagorean Theorum
+//define variables
+integer a
+integer b
+float c
+
+// Get inputs for triangle legs
+a = Get next input
+b = Get next input
+
+// Pythagorean algorithm: a2 + b2 = c2
+c = SquareRoot(a * a + b * b)
+
+
+# Count number of negative integers
+// Define Variables
+integer array(5) A
+integer count
+
+// Get inputs
+A[0] = Get next input
+A[1] = Get next input
+A[2] = Get next input
+A[3] = Get next input
+A[4] = Get next input
+
+// Calculate the number of negative integers
+if (A[0] < 0)
+   count = count + 1
+if (A[1] < 0)
+   count = count + 1
+if (A[2] < 0)
+   count = count + 1
+if (A[3] < 0)
+   count = count + 1
+if (A[4] < 0)
+   count = count + 1
+
+// Output
+Put count to output
+
+# Integer Classifier
+// Declare variables
+integer a
+
+// Read in inputs / initialize variables
+a = Get next input
+
+// Check if the number is exactly 0
+if a < 0
+   Put "negative" to output
+elseif a == 0
+   Put "zero" to output
+else
+   Put "positive" to output
+   
+# Check if integer is in range
+// Declare variables
+integer x
+
+// Read in inputs
+x = Get next input
+
+// Check if number is in range
+if x < 25
+   Put "Under range" to output
+elseif x > 75
+   Put "Above range" to output
+else
+   Put "In range" to output
+   
+# Oddity determination algorithm
+// Declare variables
+integer a
+integer b
+
+// Get inputs
+a = Get next input
+b = Get next input
+
+// Check oddity
+if a % 2 == 0 and b % 2 == 0
+   Put "Both even" to output
+elseif a % 2 == 0 or b % 2 == 0
+   Put "One even, one odd" to output
+else
+   Put "Both odd" to output
+   
+# Check if a complete square
+// Define variables
+integer a
+integer sqrt
+integer mod
+
+// Assign variables
+a = Get next input
+sqrt = SquareRoot(a)
+mod = a % sqrt
+
+// Check if number is complete square
+if mod == 0
+   Put "a is a complete square" to output
+else
+   Put "a is not a complete square" to output
+   
+# Loop example
+// Define variables
+integer i
+integer sum_odd
+integer array(12) B
+
+// Read input
+i = 0
+while (i < 12)
+   B[i] = Get next input
+   i = i + 1
+   
+// Find sum of odd number
+i = 0
+while (i < 12)
+   if B[i] % 2 == 1
+      sum_odd = sum_odd + B[i]
+   i = i + 1
+
+// Output
+Put sum_odd to output
+
+# Sum of an arbitrary array
+// Declare variables
+integer n
+integer sum
+integer array(?) A
+integer i
+
+// Read inputs
+n = Get next input
+A.size = n
+i = 0
+sum = 0
+while i < n
+   A[i] = Get next input
+   // Faster way, only one loop
+   sum = sum + A[i]
+   i = i + 1
+
+// Compute the sum
+//i = 0
+//while i < n
+//   sum = sum + A[i]
+//   i = i + 1
+
+// Output the sum
+Put sum to output
+
+# Search algorithm
+// Define variables
+integer n
+integer k
+integer array(?) A
+integer i
+integer isPresent
+
+// Read from input
+n = Get next input
+k = Get next input
+A.size = n
+i = 0
+while i < n
+   A[i] = Get next input
+   i = i + 1
+
+// Check if k is found in array
+i = 0
+isPresent = 0
+while (i < n) and (isPresent == 0)
+   if k == A[i]
+      isPresent = 1
+   i = i + 1
+
+// Output
+if isPresent == 1
+   Put "true" to output
+else
+   Put "false" to output
+   
+   
+# Search algorithm to find even integer
+// Define variables
+integer n
+integer array(?) A
+integer i
+integer isPresent
+
+// Read from input
+n = Get next input
+A.size = n
+i = 0
+while i < n
+   A[i] = Get next input
+   i = i + 1
+
+// Find out if there is at least one even integer in A
+i = 0
+isPresent = 0
+while (i < n) and (isPresent == 0)
+   if A[i] % 2 == 0
+      isPresent = 1
+   i = i + 1
+
+// Output
+if isPresent == 1
+   Put "There is at least one even integer" to output
+else
+   Put "All integers are odd" to output
+   
+# Factorial calculator
+// Declare Variables
+integer k
+integer fact
+
+// Read inputs
+k = Get next input
+fact = 1
+
+// Calculate factorial
+while k > 0
+   fact = fact * k
+   k = k - 1
+   
+// Output
+Put fact to output
+
+# Divisibility Checker
+// Define variables
+integer k
+integer n
+integer array(?) A
+integer i
+integer isDivisible
+
+// Read from input
+k = Get next input
+n = Get next input
+A.size = n
+i = 0
+while i < n
+   A[i] = Get next input
+   i = i + 1
+
+// Check divisibility
+i = 0
+isDivisible = 0
+while (i < n)
+   if A[i] % k == 0
+      isDivisible = isDivisible + 1
+   i = i + 1
+
+// Output
+Put isDivisible to output
+
+# Generic dynamic array algorithm: TODO
+
+
+
+# Nested Loop
+// Declare variables
+integer array(5) K
+integer array(?) A
+integer n
+integer i
+integer j
+integer flag
+
+// Read variables
+n = Get next input
+A.size = n
+flag = 0
+
+i = 0
+while i < K.size
+   K[i] = Get next input
+   i = i + 1
+
+i = 0
+while i < A.size
+   A[i] = Get next input
+   i = i + 1
+
+// Look for Ks in A
+
+while j < K.size
+   i = 0
+   flag = 0
+   while i < A.size and flag == 0
+      if A[i] == K[j]
+         flag = 1
+      i = i + 1
+   
+   if flag == 1
+      Put "True" to output
+   else
+      Put "False" to output
+   
+   j = j + 1
+   
+# Generalized form, all arbitrary arrays
+// Declare variables
+integer array(?) A
+integer array(?) K
+integer n
+integer m
+integer i
+integer j
+integer flag
+
+// Read variables
+n = Get next input
+A.size = n
+m = Get next input
+K.size = m
+flag = 0
+
+i = 0
+while i < K.size
+   K[i] = Get next input
+   i = i + 1
+
+i = 0
+while i < A.size
+   A[i] = Get next input
+   i = i + 1
+
+// Look for Ks in A
+
+while j < K.size
+   i = 0
+   flag = 0
+   while i < A.size and flag == 0
+      if A[i] == K[j]
+         flag = 1
+      i = i + 1
+   
+   if flag == 1
+      Put "True " to output
+   else
+      Put "False " to output
+   
+   j = j + 1
+   
+
+# Algorithm to determine if prime
+// Variables
+integer num
+integer i
+integer isComposite
+float sqrt
+
+// Get inputs
+num = Get next input
+i = 2
+isComposite = 0
+sqrt = SquareRoot(num)
+
+// Determine if a prime number
+
+while i < sqrt
+   if num % i == 0
+      isComposite = 1
+   i = i + 1
+
+// Output
+if isComposite == 1
+   Put "Composite" to output
+else
+   Put "Prime" to output
+   
+   
+   
+# Rectangle matrix generator
+// Variables
+integer n
+integer m
+integer i
+integer j
+
+// Assign variables
+i = 0
+j = 0
+n = Get next input
+m = Get next input
+
+// Output rectangle of proportions n rows and m columns
+while j < n
+   i = 0
+   while i < m
+      Put j to output
+      Put i to output
+      Put " " to output
+      i = i + 1
+   Put "\n" to output
+   j = j + 1
+   
+   
+# Implication algorithm
+// Write algorithm that takes two inputs and shows their implication
+// ie "1 -> 1 = 1"
+
+// Variables
+integer p
+integer q
+
+// Get inputs
+p = Get next input
+q = Get next input
+
